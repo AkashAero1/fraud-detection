@@ -1,0 +1,353 @@
+{
+  "overview": {
+    "rows": 590540,
+    "columns": 435,
+    "fraud_rows": 20663,
+    "fraud_rate": 0.03499000914417313,
+    "legit_per_fraud": 27.579586700866283,
+    "first_day": 1.0,
+    "last_day": 182.99920138888888,
+    "share_with_identity": 0.2442391709283029,
+    "fraud_rate_with_identity": 0.07847025299342036,
+    "fraud_rate_without_identity": 0.020938501972857248,
+    "accuracy_of_always_saying_legit": 0.9650099908558268
+  },
+  "weekly": {
+    "weeks": 27,
+    "fraud_rate_min": 0.018522992671337682,
+    "fraud_rate_max": 0.05061181735942485
+  },
+  "by_category": {
+    "ProductCD": [
+      {
+        "ProductCD": "W",
+        "transactions": 439670,
+        "fraud_rate": 0.0204
+      },
+      {
+        "ProductCD": "R",
+        "transactions": 37699,
+        "fraud_rate": 0.0378
+      },
+      {
+        "ProductCD": "H",
+        "transactions": 33024,
+        "fraud_rate": 0.0477
+      },
+      {
+        "ProductCD": "S",
+        "transactions": 11628,
+        "fraud_rate": 0.059
+      },
+      {
+        "ProductCD": "C",
+        "transactions": 68519,
+        "fraud_rate": 0.1169
+      }
+    ],
+    "card4": [
+      {
+        "card4": "(missing)",
+        "transactions": 1577,
+        "fraud_rate": 0.026
+      },
+      {
+        "card4": "american express",
+        "transactions": 8328,
+        "fraud_rate": 0.0287
+      },
+      {
+        "card4": "mastercard",
+        "transactions": 189217,
+        "fraud_rate": 0.0343
+      },
+      {
+        "card4": "visa",
+        "transactions": 384767,
+        "fraud_rate": 0.0348
+      },
+      {
+        "card4": "discover",
+        "transactions": 6651,
+        "fraud_rate": 0.0773
+      }
+    ],
+    "card6": [
+      {
+        "card6": "debit",
+        "transactions": 439938,
+        "fraud_rate": 0.0243
+      },
+      {
+        "card6": "(missing)",
+        "transactions": 1571,
+        "fraud_rate": 0.0248
+      },
+      {
+        "card6": "credit",
+        "transactions": 148986,
+        "fraud_rate": 0.0668
+      }
+    ],
+    "DeviceType": [
+      {
+        "DeviceType": "(missing)",
+        "transactions": 449730,
+        "fraud_rate": 0.021
+      },
+      {
+        "DeviceType": "desktop",
+        "transactions": 85165,
+        "fraud_rate": 0.0652
+      },
+      {
+        "DeviceType": "mobile",
+        "transactions": 55645,
+        "fraud_rate": 0.1017
+      }
+    ],
+    "P_emaildomain": [
+      {
+        "P_emaildomain": "att.net",
+        "transactions": 4033,
+        "fraud_rate": 0.0074
+      },
+      {
+        "P_emaildomain": "aol.com",
+        "transactions": 28289,
+        "fraud_rate": 0.0218
+      },
+      {
+        "P_emaildomain": "msn.com",
+        "transactions": 4092,
+        "fraud_rate": 0.022
+      },
+      {
+        "P_emaildomain": "yahoo.com",
+        "transactions": 100934,
+        "fraud_rate": 0.0228
+      },
+      {
+        "P_emaildomain": "anonymous.com",
+        "transactions": 36998,
+        "fraud_rate": 0.0232
+      },
+      {
+        "P_emaildomain": "live.com",
+        "transactions": 3041,
+        "fraud_rate": 0.0276
+      },
+      {
+        "P_emaildomain": "(missing)",
+        "transactions": 94456,
+        "fraud_rate": 0.0295
+      },
+      {
+        "P_emaildomain": "comcast.net",
+        "transactions": 7888,
+        "fraud_rate": 0.0312
+      },
+      {
+        "P_emaildomain": "icloud.com",
+        "transactions": 6267,
+        "fraud_rate": 0.0314
+      },
+      {
+        "P_emaildomain": "gmail.com",
+        "transactions": 228355,
+        "fraud_rate": 0.0435
+      },
+      {
+        "P_emaildomain": "hotmail.com",
+        "transactions": 45250,
+        "fraud_rate": 0.053
+      },
+      {
+        "P_emaildomain": "outlook.com",
+        "transactions": 5096,
+        "fraud_rate": 0.0946
+      }
+    ]
+  },
+  "amounts": {
+    "median_amount_legit": 68.5,
+    "median_amount_fraud": 75.0,
+    "mean_amount_legit": 134.51166457849678,
+    "mean_amount_fraud": 149.24477858974979
+  },
+  "hour_of_day": {
+    "lowest_rate_hour": 13,
+    "lowest_rate": 0.02288949052424317,
+    "highest_rate_hour": 7,
+    "highest_rate": 0.10610151187904968
+  },
+  "card1_repeats": {
+    "distinct_card1": 13553,
+    "median_tx_per_card1": 4.0,
+    "share_tx_whose_card1_seen_10plus_times": 0.9524977139567176
+  },
+  "top_columns_early_period": [
+    {
+      "column": "C4",
+      "auc": 0.679,
+      "separation": 0.3579,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.0,
+      "missing_in_fraud": 0.0
+    },
+    {
+      "column": "C8",
+      "auc": 0.6718,
+      "separation": 0.3436,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.0,
+      "missing_in_fraud": 0.0
+    },
+    {
+      "column": "C10",
+      "auc": 0.6671,
+      "separation": 0.3341,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.0,
+      "missing_in_fraud": 0.0
+    },
+    {
+      "column": "V168",
+      "auc": 0.6647,
+      "separation": 0.3294,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V203",
+      "auc": 0.6642,
+      "separation": 0.3285,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V204",
+      "auc": 0.6641,
+      "separation": 0.3282,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V199",
+      "auc": 0.6641,
+      "separation": 0.3281,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V201",
+      "auc": 0.6634,
+      "separation": 0.3269,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7434,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V167",
+      "auc": 0.6626,
+      "separation": 0.3252,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V171",
+      "auc": 0.6623,
+      "separation": 0.3245,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7434,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V178",
+      "auc": 0.6621,
+      "separation": 0.3242,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V200",
+      "auc": 0.662,
+      "separation": 0.324,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7434,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V202",
+      "auc": 0.662,
+      "separation": 0.3239,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V212",
+      "auc": 0.6619,
+      "separation": 0.3238,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V179",
+      "auc": 0.6616,
+      "separation": 0.3231,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V187",
+      "auc": 0.6614,
+      "separation": 0.3229,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V190",
+      "auc": 0.6614,
+      "separation": 0.3229,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V213",
+      "auc": 0.6613,
+      "separation": 0.3226,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "V170",
+      "auc": 0.6606,
+      "separation": 0.3213,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7434,
+      "missing_in_fraud": 0.4667
+    },
+    {
+      "column": "id_17",
+      "auc": 0.6599,
+      "separation": 0.3199,
+      "higher_means": "fraud",
+      "missing_in_legit": 0.7433,
+      "missing_in_fraud": 0.4644
+    }
+  ],
+  "explore_fraction": 0.6,
+  "explore_until_day": 101.22421296296297
+}

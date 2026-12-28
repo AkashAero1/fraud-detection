@@ -1,0 +1,31 @@
+[project]
+name = "fraud-detection"
+version = "0.1.0"
+description = "Payments fraud detection on IEEE-CIS: time-based split, leak-free features, LightGBM, cost-based threshold, SHAP and a FastAPI scoring service"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "pyarrow>=16.0",
+    "scikit-learn>=1.5",
+    "lightgbm>=4.5",
+    "imbalanced-learn>=0.12",
+    "shap>=0.46",
+    "matplotlib>=3.9",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["fraud"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

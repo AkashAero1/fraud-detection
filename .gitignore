@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secrets: API keys live here, never on GitHub
+settings.local.toml
+
+# Kaggle data. The competition rules (section 7B) forbid redistributing it,
+# so raw files, processed copies and anything row-level stay on this machine.
+data/
+*.zip
+*.csv
+*.parquet
+
+# Trained models are rebuilt by the pipeline
+models/

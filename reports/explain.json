@@ -1,0 +1,170 @@
+{
+  "sample_rows": 5000,
+  "shap_vs_lightgbm_native_max_abs_diff": 0.0,
+  "global_top": [
+    {
+      "feature": "C13",
+      "description": "masked count feature C13 (e.g. addresses linked to the card)",
+      "mean_abs_shap": 0.6668
+    },
+    {
+      "feature": "C1",
+      "description": "masked count feature C1 (e.g. addresses linked to the card)",
+      "mean_abs_shap": 0.3941
+    },
+    {
+      "feature": "card1",
+      "description": "card identifier (card1)",
+      "mean_abs_shap": 0.2877
+    },
+    {
+      "feature": "C14",
+      "description": "masked count feature C14 (e.g. addresses linked to the card)",
+      "mean_abs_shap": 0.2785
+    },
+    {
+      "feature": "card1_amt_mean_30d",
+      "description": "average amount of this card over the past 30 days",
+      "mean_abs_shap": 0.2743
+    },
+    {
+      "feature": "P_emaildomain",
+      "description": "purchaser email domain",
+      "mean_abs_shap": 0.2677
+    },
+    {
+      "feature": "card2",
+      "description": "card info (card2)",
+      "mean_abs_shap": 0.2609
+    },
+    {
+      "feature": "C5",
+      "description": "masked count feature C5 (e.g. addresses linked to the card)",
+      "mean_abs_shap": 0.2578
+    },
+    {
+      "feature": "addr1",
+      "description": "billing region",
+      "mean_abs_shap": 0.2418
+    },
+    {
+      "feature": "card1_cnt_30d",
+      "description": "number of earlier transactions by this card in the past 30 days",
+      "mean_abs_shap": 0.2329
+    },
+    {
+      "feature": "D1",
+      "description": "masked time-gap feature D1 (days, e.g. since a previous event)",
+      "mean_abs_shap": 0.2251
+    },
+    {
+      "feature": "C2",
+      "description": "masked count feature C2 (e.g. addresses linked to the card)",
+      "mean_abs_shap": 0.2229
+    },
+    {
+      "feature": "TransactionAmt",
+      "description": "transaction amount (USD)",
+      "mean_abs_shap": 0.2133
+    },
+    {
+      "feature": "card6",
+      "description": "card type (debit/credit)",
+      "mean_abs_shap": 0.2038
+    },
+    {
+      "feature": "D10",
+      "description": "masked time-gap feature D10 (days, e.g. since a previous event)",
+      "mean_abs_shap": 0.1894
+    },
+    {
+      "feature": "card1_amt_ratio_30d",
+      "description": "amount compared with this card's average over the past 30 days",
+      "mean_abs_shap": 0.1789
+    },
+    {
+      "feature": "C11",
+      "description": "masked count feature C11 (e.g. addresses linked to the card)",
+      "mean_abs_shap": 0.1754
+    },
+    {
+      "feature": "dist1",
+      "description": "distance between addresses (dist1)",
+      "mean_abs_shap": 0.1713
+    },
+    {
+      "feature": "card1_cnt_7d",
+      "description": "number of earlier transactions by this card in the past 7 days",
+      "mean_abs_shap": 0.169
+    },
+    {
+      "feature": "amt_cents",
+      "description": "cents part of the amount",
+      "mean_abs_shap": 0.1669
+    }
+  ],
+  "examples": {
+    "caught_fraud": {
+      "probability": 0.9998311578606063,
+      "actual": "fraud",
+      "top_contributions": [
+        {
+          "feature": "C1",
+          "description": "masked count feature C1 (e.g. addresses linked to the card)",
+          "shap_log_odds": 5.2991
+        },
+        {
+          "feature": "C11",
+          "description": "masked count feature C11 (e.g. addresses linked to the card)",
+          "shap_log_odds": 1.8423
+        },
+        {
+          "feature": "C12",
+          "description": "masked count feature C12 (e.g. addresses linked to the card)",
+          "shap_log_odds": 1.6547
+        },
+        {
+          "feature": "C8",
+          "description": "masked count feature C8 (e.g. addresses linked to the card)",
+          "shap_log_odds": 1.248
+        },
+        {
+          "feature": "C10",
+          "description": "masked count feature C10 (e.g. addresses linked to the card)",
+          "shap_log_odds": 1.0921
+        }
+      ]
+    },
+    "false_alarm": {
+      "probability": 0.9974641116828212,
+      "actual": "legit",
+      "top_contributions": [
+        {
+          "feature": "C13",
+          "description": "masked count feature C13 (e.g. addresses linked to the card)",
+          "shap_log_odds": 2.3116
+        },
+        {
+          "feature": "C1",
+          "description": "masked count feature C1 (e.g. addresses linked to the card)",
+          "shap_log_odds": 2.1472
+        },
+        {
+          "feature": "C14",
+          "description": "masked count feature C14 (e.g. addresses linked to the card)",
+          "shap_log_odds": 1.4709
+        },
+        {
+          "feature": "id_01",
+          "description": "device/network identity feature id_01 (meaning masked)",
+          "shap_log_odds": 0.9461
+        },
+        {
+          "feature": "V189",
+          "description": "Vesta-engineered feature V189 (meaning not published)",
+          "shap_log_odds": 0.891
+        }
+      ]
+    }
+  }
+}

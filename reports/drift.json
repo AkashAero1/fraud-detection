@@ -1,0 +1,232 @@
+{
+  "first test week (days 151-157)": {
+    "rows": 22071,
+    "features": [
+      {
+        "feature": "id_31",
+        "psi": 0.5993,
+        "status": "shifted"
+      },
+      {
+        "feature": "D15",
+        "psi": 0.1554,
+        "status": "watch"
+      },
+      {
+        "feature": "ProductCD",
+        "psi": 0.0947,
+        "status": "stable"
+      },
+      {
+        "feature": "DeviceInfo",
+        "psi": 0.069,
+        "status": "stable"
+      },
+      {
+        "feature": "card1_amt_mean_30d",
+        "psi": 0.0674,
+        "status": "stable"
+      },
+      {
+        "feature": "V243",
+        "psi": 0.06,
+        "status": "stable"
+      },
+      {
+        "feature": "C8",
+        "psi": 0.0589,
+        "status": "stable"
+      },
+      {
+        "feature": "D2",
+        "psi": 0.0536,
+        "status": "stable"
+      },
+      {
+        "feature": "R_emaildomain",
+        "psi": 0.0504,
+        "status": "stable"
+      },
+      {
+        "feature": "card1_secs_since_prev",
+        "psi": 0.0456,
+        "status": "stable"
+      },
+      {
+        "feature": "C13",
+        "psi": 0.0433,
+        "status": "stable"
+      },
+      {
+        "feature": "card2",
+        "psi": 0.0264,
+        "status": "stable"
+      },
+      {
+        "feature": "card1_cnt_30d",
+        "psi": 0.0249,
+        "status": "stable"
+      },
+      {
+        "feature": "C2",
+        "psi": 0.0201,
+        "status": "stable"
+      },
+      {
+        "feature": "C1",
+        "psi": 0.0162,
+        "status": "stable"
+      },
+      {
+        "feature": "card1",
+        "psi": 0.015,
+        "status": "stable"
+      },
+      {
+        "feature": "C14",
+        "psi": 0.0138,
+        "status": "stable"
+      },
+      {
+        "feature": "TransactionAmt",
+        "psi": 0.0126,
+        "status": "stable"
+      },
+      {
+        "feature": "amt_log",
+        "psi": 0.0126,
+        "status": "stable"
+      },
+      {
+        "feature": "card1_amt_ratio_30d",
+        "psi": 0.0083,
+        "status": "stable"
+      },
+      {
+        "feature": "addr1",
+        "psi": 0.0072,
+        "status": "stable"
+      },
+      {
+        "feature": "card1_cnt_7d",
+        "psi": 0.0018,
+        "status": "stable"
+      }
+    ]
+  },
+  "last test week (days 176-182)": {
+    "rows": 17752,
+    "features": [
+      {
+        "feature": "id_31",
+        "psi": 0.7466,
+        "status": "shifted"
+      },
+      {
+        "feature": "D15",
+        "psi": 0.138,
+        "status": "watch"
+      },
+      {
+        "feature": "card1_cnt_7d",
+        "psi": 0.1011,
+        "status": "watch"
+      },
+      {
+        "feature": "ProductCD",
+        "psi": 0.0708,
+        "status": "stable"
+      },
+      {
+        "feature": "card1_secs_since_prev",
+        "psi": 0.0593,
+        "status": "stable"
+      },
+      {
+        "feature": "DeviceInfo",
+        "psi": 0.0551,
+        "status": "stable"
+      },
+      {
+        "feature": "card1_amt_mean_30d",
+        "psi": 0.0442,
+        "status": "stable"
+      },
+      {
+        "feature": "D2",
+        "psi": 0.0407,
+        "status": "stable"
+      },
+      {
+        "feature": "C8",
+        "psi": 0.0379,
+        "status": "stable"
+      },
+      {
+        "feature": "V243",
+        "psi": 0.036,
+        "status": "stable"
+      },
+      {
+        "feature": "R_emaildomain",
+        "psi": 0.0328,
+        "status": "stable"
+      },
+      {
+        "feature": "C13",
+        "psi": 0.0272,
+        "status": "stable"
+      },
+      {
+        "feature": "card1_cnt_30d",
+        "psi": 0.0206,
+        "status": "stable"
+      },
+      {
+        "feature": "C2",
+        "psi": 0.0144,
+        "status": "stable"
+      },
+      {
+        "feature": "C1",
+        "psi": 0.0111,
+        "status": "stable"
+      },
+      {
+        "feature": "card2",
+        "psi": 0.0088,
+        "status": "stable"
+      },
+      {
+        "feature": "TransactionAmt",
+        "psi": 0.0076,
+        "status": "stable"
+      },
+      {
+        "feature": "amt_log",
+        "psi": 0.0076,
+        "status": "stable"
+      },
+      {
+        "feature": "card1",
+        "psi": 0.007,
+        "status": "stable"
+      },
+      {
+        "feature": "addr1",
+        "psi": 0.0068,
+        "status": "stable"
+      },
+      {
+        "feature": "C14",
+        "psi": 0.0067,
+        "status": "stable"
+      },
+      {
+        "feature": "card1_amt_ratio_30d",
+        "psi": 0.0056,
+        "status": "stable"
+      }
+    ]
+  }
+}

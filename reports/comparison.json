@@ -1,0 +1,17 @@
+{
+  "main_minus_baseline": {
+    "pr_auc": {
+      "value": 0.10638184159777064,
+      "ci_low": 0.06995437155856837,
+      "ci_high": 0.1469515224595352
+    },
+    "recall_at_precision": {
+      "value": 0.10270774976657326,
+      "ci_low": 0.06130208343114482,
+      "ci_high": 0.15250282267946366
+    }
+  },
+  "share_of_resamples_main_better_pr_auc": 1.0,
+  "n_boot": 1000,
+  "bootstrap_groups": "card1"
+}
